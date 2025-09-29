@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pojok Cafe | Pojok</title>
+    <!-- Linking Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+    <!-- Linking Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header / Navbar -->
+    <header>
+      <nav class="navbar">
+        <a href="#" class="nav-logo">
+          <img src="PPPojok.png" width="50" height="50">
+        <ul class="nav-menu">
+          <button id="menu-close-button" class="fas fa-times"></button>
+          <li class="nav-item">
+            <a href="#" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#menu" class="nav-link">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+        <button id="menu-open-button" class="fas fa-bars"></button>
+      </nav>
+    </header>
+    <main>
+      <!-- Hero section -->
+      <section class="hero-section">
+        <div class="section-content">
+          <div class="hero-details">
+            <h2 class="title">Best Cafe in Your Town!</h2>
+            <h3 class="subtitle">Make your day great with our menu!</h3>
+            <p class="description">Welcome to our cafe paradise, where every foods tells a story and every drinks sparks joy.</p>
+            <div class="buttons">
+              <a href="#" class="button order-now">Order Now</a>
+              <a href="#contact" class="button contact-us">Contact Us</a>
+            </div>
+          </div>
+          <div class="hero-image-wrapper">
+            <img src="....." alt="Coffee" class="hero-image" />
+          </div>
+        </div>
+      </section>
+      <!-- About section -->
+      <section class="about-section" id="about">
+        <div class="section-content">
+          <div class="about-image-wrapper">
+            <img src="images/about-image.jpg" alt="About" class="about-image" />
+          </div>
+          <div class="about-details">
+            <h2 class="section-title">About Us</h2>
+            <p class="text">At Pojok cafe in Braga, Bandung, Indonesia. Located in a quiet corner of the city, Pojok is a cafe that offers a warm and intimate atmosphere for anyone who wants to take a break from the hustle and bustle of daily activities.</p>
+            <div class="social-link-list">
+              <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Menu section -->
+      <section class="menu-section" id="menu">
+        <h2 class="section-title">Our Menu</h2>
+        <div class="section-content">
+          <ul class="menu-list">
+            <li class="menu-item">
+              <img src="americano.jpg" alt="Americano" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Iced Americano</h3>
+                <p class="text">An Americano is a coffee drink made from one or two shots of espresso mixed with hot water.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="latte.jpg" alt="Hot Latte" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Hot Latte</h3>
+                <p class="text">A latte is a coffee drink consisting of espresso and steamed milk, with a thin layer of foam on top.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="mocha.jpg" alt="Mocha" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Iced Mocha</h3>
+                <p class="text">A mild, creamy flavor with a hint of bitterness from the coffee balanced with the natural sweetness of milk.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="Cheese cake.jpg" alt="Cheese Cake" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Cheese Cake</h3>
+                <p class="text">A soft cake with a creamy taste and a slight sourness characteristic of cream cheese.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="Mille crepes.jpg" alt="Mille Crepes" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Mille Crepes</h3>
+                <p class="text">Mille crepes is a cake made from thin layers of crepes stacked on top of each other and filled with cream between each layer.</p>
+              </div>
+            </li>
+            <li class="menu-item">
+              <img src="Cookies.jpg" alt="Cookies" class="menu-image" />
+              <div class="menu-details">
+                <h3 class="name">Cookies</h3>
+                <p class="text">Cookies are crispy on the outside but chewy on the inside with chocolate chips sprinkled on top.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- Contact section -->
+      <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="section-content">
+          <ul class="contact-info-list">
+            <li class="contact-info">
+              <i class="fa-solid fa-location-crosshairs"></i>
+              <p>Jl.Braga, Kec. Sumur Bandung, Kota Bandung, Jawa Barat 40111</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-regular fa-envelope"></i>
+              <p>pojok@pojokcafeshop.com</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-phone"></i>
+              <p>(+62) 8098-0987-6754</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-regular fa-clock"></i>
+              <p>Monday - Friday: 9:00 AM - 5:00 PM</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-regular fa-clock"></i>
+              <p>Saturday: 2:00 PM - 1:00 AM</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-regular fa-clock"></i>
+              <p>Sunday: Closed</p>
+            </li>
+            <li class="contact-info">
+              <i class="fa-solid fa-globe"></i>
+              <p>www.pojokcafe.com</p>
+            </li>
+          </ul>
+          <form action="#" class="contact-form">
+            <input type="text" placeholder="Your name" class="form-input" required />
+            <input type="email" placeholder="Your email" class="form-input" required />
+            <textarea placeholder="Your message" class="form-input" required></textarea>
+            <button type="submit" class="button submit-button">Submit</button>
+          </form>
+        </div>
+      </section>
+      <!-- Footer section -->
+      <footer class="footer-section">
+        <div class="section-content">
+          <p class="copyright-text">© 2025 Pojok Cafe</p>
+          <div class="social-link-list">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+          <p class="policy-text">
+            <a href="#" class="policy-link">Privacy policy</a>
+            <span class="separator">•</span>
+            <a href="#" class="policy-link">Refund policy</a>
+          </p>
+        </div>
+      </footer>
+    </main>
+    <!-- Linking Swiper script -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Linking custom script -->
+    <script src="script.js"></script>
+  </body>
+</html>
